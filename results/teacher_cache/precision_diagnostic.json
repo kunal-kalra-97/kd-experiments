@@ -1,0 +1,23 @@
+{
+ "model": "EleutherAI/pythia-160m",
+ "comparisons": {
+  "low batched vs low single": {
+   "max_abs_prob_diff": 0.12040090046732382,
+   "mean_KL_nats": 0.01253426139598994,
+   "mean_abs_dlogp_target": 0.1236910085166687,
+   "top1_differs": 0.038834951456310676
+  },
+  "low batched vs fp32 single": {
+   "max_abs_prob_diff": 0.1472120040050074,
+   "mean_KL_nats": 0.009764263853280344,
+   "mean_abs_dlogp_target": 0.13070228086214838,
+   "top1_differs": 0.04854368932038835
+  },
+  "fp32 batched vs fp32 single": {
+   "max_abs_prob_diff": 0.0006553289806031093,
+   "mean_KL_nats": 1.2932739427275134e-07,
+   "mean_abs_dlogp_target": 0.00045604652327313586,
+   "top1_differs": 0.0
+  }
+ }
+}

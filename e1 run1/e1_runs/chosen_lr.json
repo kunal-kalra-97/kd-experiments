@@ -1,0 +1,7 @@
+{
+ "SFT": 3e-05,
+ "KD:pythia-410m": 3e-05,
+ "KD:pythia-1.4b": 3e-05,
+ "KD:pythia-2.8b": 3e-05,
+ "KD:pythia-6.9b": 3e-05
+}
