@@ -1,0 +1,85 @@
+{
+ "teacher": "EleutherAI/pythia-1.4b",
+ "student": "EleutherAI/pythia-160m",
+ "seed": 0,
+ "split2_seed": 2024,
+ "n_teacher_half": 1929,
+ "n_student_half": 1929,
+ "untrained_teacher_val_acc": 0.513,
+ "teacher_val": {
+  "acc": 0.768,
+  "token_ce": 0.7262171100626749,
+  "p_first_tok": 0.7364242907311441,
+  "p_all_tok": 0.8227066748280203,
+  "frac_p_gt_0.9": 0.7508153946510111
+ },
+ "teacher_best_lr": 0.0001,
+ "teacher_best_epoch": 2,
+ "teacher_runs": [
+  {
+   "lr": 0.0001,
+   "val_acc_by_epoch": [
+    0.765,
+    0.768,
+    0.764
+   ],
+   "train_seconds": 321.770918333,
+   "train_tokens_per_s": 1470.4778245693753,
+   "train_peak_mem_gb": 12.413657088
+  },
+  {
+   "lr": 0.0003,
+   "val_acc_by_epoch": [
+    0.744,
+    0.74,
+    0.755
+   ],
+   "train_seconds": 326.26228421099995,
+   "train_tokens_per_s": 1450.2350498288072,
+   "train_peak_mem_gb": 12.413952
+  }
+ ],
+ "teacher_confidence_student_half": {
+  "untrained": {
+   "p_first_tok": 0.2835785581830387,
+   "p_all_tok": 0.5317609560234401,
+   "frac_p_gt_0.9": 0.3525746146277468
+  },
+  "fine_tuned": {
+   "acc": 0.7796785899429757,
+   "token_ce": 0.6762687216543888,
+   "p_first_tok": 0.7428009399227432,
+   "p_all_tok": 0.8340385964781244,
+   "frac_p_gt_0.9": 0.7645129550672352
+  }
+ },
+ "student_zero_shot_val": {
+  "acc": 0.249,
+  "token_ce": 3.281486459806639,
+  "p_first_tok": 0.09036870475957545,
+  "p_all_tok": 0.36187382952548475,
+  "frac_p_gt_0.9": 0.25896934116112197
+ },
+ "student_val": {
+  "acc": 0.497,
+  "token_ce": 3.542039237557574,
+  "p_first_tok": 0.48090321032831784,
+  "p_all_tok": 0.6408742994966475,
+  "frac_p_gt_0.9": 0.5772994129158513
+ },
+ "student_val_acc_by_epoch": [
+  0.381,
+  0.383,
+  0.408,
+  0.451,
+  0.497
+ ],
+ "student_efficiency": {
+  "train_seconds": 124.1079397919998,
+  "train_tokens_per_s": 6283.159653660342,
+  "train_peak_mem_gb": 4.777574912
+ },
+ "gap_teacher_minus_student": 0.271,
+ "verdict": "PROCEED: the fine-tuned teacher is clearly better; build the full pipeline",
+ "near_boundary": false
+}

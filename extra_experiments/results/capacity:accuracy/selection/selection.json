@@ -1,0 +1,154 @@
+{
+ "student_A": {
+  "model": "EleutherAI/pythia-70m",
+  "revision": "main (step143000)",
+  "match_acc": 14.885626493683851,
+  "match_token_ce": 4.341295165763066,
+  "test_zero_shot_acc": 15.466718416456432,
+  "test_zero_shot_token_ce": 4.341571122519676,
+  "lr": 1e-05
+ },
+ "student_B": {
+  "model": "EleutherAI/pythia-160m",
+  "revision": "step4000",
+  "step": 4000,
+  "match_acc": 14.85148514851485,
+  "match_token_ce": 4.007796937523354,
+  "difference_vs_A": -0.034141345169000914,
+  "matched": true,
+  "test_zero_shot_acc": 15.835435668542598,
+  "test_zero_shot_token_ce": 3.9951811036668587,
+  "lr": 3e-05
+ },
+ "student_C": {
+  "model": "EleutherAI/pythia-160m",
+  "revision": "main (step143000)",
+  "lr": 3e-05
+ },
+ "A_B_same_outcome_share": 0.901331512461591,
+ "A_B_both_right_share": 0.099351314441789,
+ "A_B_both_wrong_share": 0.801980198019802,
+ "share_of_A_correct_also_B_correct": 0.6674311926605505,
+ "search": {
+  "rule": "first checkpoint with accuracy >= A by binary search, then closest of it and its two neighbours",
+  "matching_set": "validation (1000) + student half (1929)",
+  "tolerance_points": 1.5,
+  "target_bracketed": true,
+  "evaluated": [
+   {
+    "step": 1,
+    "acc": 0.0,
+    "token_ce": 11.01698642857259,
+    "diff_vs_A": -14.885626493683851
+   },
+   {
+    "step": 512,
+    "acc": 0.0,
+    "token_ce": 8.855598458760902,
+    "diff_vs_A": -14.885626493683851
+   },
+   {
+    "step": 3000,
+    "acc": 13.793103448275861,
+    "token_ce": 4.240292456038443,
+    "diff_vs_A": -1.0925230454079902
+   },
+   {
+    "step": 4000,
+    "acc": 14.85148514851485,
+    "token_ce": 4.007796937523354,
+    "diff_vs_A": -0.034141345169000914
+   },
+   {
+    "step": 5000,
+    "acc": 17.34380334585183,
+    "token_ce": 3.810081929352585,
+    "diff_vs_A": 2.458176852167977
+   },
+   {
+    "step": 6000,
+    "acc": 18.538750426766814,
+    "token_ce": 3.643664386468142,
+    "diff_vs_A": 3.653123933082963
+   },
+   {
+    "step": 9000,
+    "acc": 19.39228405599181,
+    "token_ce": 3.5616774190717675,
+    "diff_vs_A": 4.506657562307957
+   },
+   {
+    "step": 28000,
+    "acc": 21.748036872652783,
+    "token_ce": 3.345841095516245,
+    "diff_vs_A": 6.8624103789689315
+   },
+   {
+    "step": 66000,
+    "acc": 22.02116763400478,
+    "token_ce": 3.10768538594428,
+    "diff_vs_A": 7.135541140320928
+   },
+   {
+    "step": 142000,
+    "acc": 22.772277227722775,
+    "token_ce": 3.1945795047780665,
+    "diff_vs_A": 7.886650734038923
+   }
+  ]
+ },
+ "lr_check": {
+  "grid": [
+   1e-05,
+   3e-05,
+   0.0001
+  ],
+  "default": 3e-05,
+  "margin_points": 1.0,
+  "seed": 1,
+  "epochs": 8,
+  "results": {
+   "A": [
+    {
+     "lr": 1e-05,
+     "val_acc": 42.3,
+     "val_token_ce": 3.490610650902165,
+     "train_minutes": 1.7449967242166669
+    },
+    {
+     "lr": 3e-05,
+     "val_acc": 39.300000000000004,
+     "val_token_ce": 5.97877439569041,
+     "train_minutes": 1.7380218624166655
+    },
+    {
+     "lr": 0.0001,
+     "val_acc": 33.5,
+     "val_token_ce": 8.405537456270718,
+     "train_minutes": 1.7369882643333332
+    }
+   ],
+   "B": [
+    {
+     "lr": 1e-05,
+     "val_acc": 53.0,
+     "val_token_ce": 2.0698212848728255,
+     "train_minutes": 3.34386905995
+    },
+    {
+     "lr": 3e-05,
+     "val_acc": 52.400000000000006,
+     "val_token_ce": 2.138192038713388,
+     "train_minutes": 3.3393839798666667
+    },
+    {
+     "lr": 0.0001,
+     "val_acc": 45.9,
+     "val_token_ce": 2.754083632690232,
+     "train_minutes": 3.3397858544833334
+    }
+   ]
+  }
+ },
+ "written_utc": "2026-12-06T23:46:59+00:00"
+}
