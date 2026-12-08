@@ -1,0 +1,13 @@
+{
+ "beta_eq": 0.25020370257153,
+ "beta_high": 1.0,
+ "anchor": "pythia-410m",
+ "nt_weight": {
+  "ft:pythia-410m": 0.25020370257153,
+  "ft:pythia-1.4b": 0.1748025516554227,
+  "ft:pythia-2.8b": 0.15192440485035608,
+  "untrained:pythia-410m": 0.5373671439313226,
+  "untrained:pythia-1.4b": 0.4682390465170908,
+  "untrained:pythia-2.8b": 0.4453687104171441
+ }
+}
