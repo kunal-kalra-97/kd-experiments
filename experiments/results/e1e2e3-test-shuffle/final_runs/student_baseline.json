@@ -1,0 +1,8 @@
+{
+ "zero_shot_val_acc": 0.249,
+ "zero_shot_test_acc": 0.2235590917911896,
+ "zero_shot_val_token_ce": 3.281486459806639,
+ "zero_shot_test_token_ce": 3.323028652678512,
+ "inference_latency_ms": 93.17534020000039,
+ "inference_throughput_tok_s": 743.6297326123233
+}
