@@ -1,2 +1,7 @@
+logprobs.npy
+*.safetensors
+*.bin
+model_*/
+__pycache__/
 .idea
 .DS_Store

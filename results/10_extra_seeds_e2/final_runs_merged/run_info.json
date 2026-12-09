@@ -1,0 +1,183 @@
+{
+ "settings": {
+  "student": "EleutherAI/pythia-160m",
+  "teachers": [
+   "pythia-410m",
+   "pythia-2.8b"
+  ],
+  "lr": 3e-05,
+  "epochs": 8,
+  "batch_size": 16,
+  "weight_decay": 0.01,
+  "warmup_frac": 0.05,
+  "grad_clip": 1.0,
+  "new_conditions": [
+   "E2-eq410m:pythia-410m",
+   "E2-eq410m:pythia-2.8b",
+   "E2-eq2.8b:pythia-410m",
+   "E2-eq2.8b:pythia-2.8b"
+  ],
+  "new_seeds": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ]
+ },
+ "seeds_per_condition": {
+  "SFT": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "KD:pythia-410m": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "KD:pythia-2.8b": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "E2-eq410m:pythia-410m": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "E2-eq410m:pythia-2.8b": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "E2-eq2.8b:pythia-410m": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "E2-eq2.8b:pythia-2.8b": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "E3-eq410m:pythia-410m": [
+   1,
+   2,
+   3
+  ],
+  "E3-eq410m:pythia-2.8b": [
+   1,
+   2,
+   3
+  ],
+  "E3shuf-eq410m:pythia-410m": [
+   1,
+   2,
+   3
+  ],
+  "E3shuf-eq410m:pythia-2.8b": [
+   1,
+   2,
+   3
+  ],
+  "E3-b1:pythia-410m": [
+   1,
+   2,
+   3
+  ],
+  "E3-b1:pythia-2.8b": [
+   1,
+   2,
+   3
+  ],
+  "E3shuf-b1:pythia-410m": [
+   1,
+   2,
+   3
+  ],
+  "E3shuf-b1:pythia-2.8b": [
+   1,
+   2,
+   3
+  ]
+ },
+ "beta": {
+  "pythia-410m": 0.25020370257153,
+  "pythia-2.8b": 0.15192440485035608
+ },
+ "beta_full": 1.0,
+ "zero_shot": {
+  "zero_shot_val_acc": 0.249,
+  "zero_shot_test_acc": 0.2235590917911896,
+  "zero_shot_val_token_ce": 3.281486459806639,
+  "zero_shot_test_token_ce": 3.323028652678512
+ },
+ "student_inference": {
+  "inference_latency_ms": 93.17534020000039,
+  "inference_throughput_tok_s": 743.6297326123233
+ },
+ "teachers": {
+  "pythia-410m": {
+   "test_acc": 0.69241218707549,
+   "val_acc": 0.696,
+   "inference_latency_ms": 146.72733249999965,
+   "inference_throughput_tok_s": 468.78000686464947
+  },
+  "pythia-2.8b": {
+   "test_acc": 0.8105957694546866,
+   "val_acc": 0.81,
+   "inference_latency_ms": 327.03619968000567,
+   "inference_throughput_tok_s": 125.00078168457631
+  }
+ },
+ "reproduction_check": {
+  "condition": "E2-eq410m:pythia-410m",
+  "seed": 1,
+  "stored_test_acc": 0.5266834853483408,
+  "rerun_test_acc": 0.5266834853483408,
+  "difference_points": 0.0,
+  "test_passages_agreeing": 1.0
+ },
+ "gpu_hours_by_session": {
+  "session1_final_run": 3.1672860624527783,
+  "session2_extra_seeds": 1.0118132832533315,
+  "session3_e2_seeds": 1.3783516009030545
+ },
+ "written_utc": "2026-12-07T03:31:30+00:00"
+}

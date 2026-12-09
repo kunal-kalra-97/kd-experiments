@@ -1,0 +1,6 @@
+model,lambada_acc,lambada_ppl,lambada_token_ce,lambada_n,lambada_p_first_tok,lambada_p_all_tok,lambada_frac_p_gt_0.9_all,lambada_n_answer_tokens,params_millions,n_gpus,score_tokens_per_s,score_peak_mem_gb,gen_bs1_latency_ms_per_call,gen_bs1_output_tokens_per_s,gen_bs1_peak_mem_gb,gen_bs16_output_tokens_per_s,gen_bs16_peak_mem_gb,inference_tflops_est,gpu_hours
+EleutherAI/pythia-70m,0.1846,141.6111,3.6183,5153,0.0885,0.2987,0.207,7054,70.4266,1,47104.3834,0.7575,47.4597,168.5641,0.1533,1375.7912,0.196,58.2416,0.0032
+EleutherAI/pythia-160m,0.3289,37.9986,2.6573,5153,0.1575,0.3606,0.2308,7054,162.3229,1,42427.567,0.9975,80.4857,99.3965,0.3412,935.922,0.4375,134.2382,0.0039
+EleutherAI/pythia-410m,0.5152,10.8414,1.7411,5153,0.2697,0.4513,0.2583,7054,405.334,1,19897.2535,1.6175,147.7569,54.143,0.8344,506.6517,1.0475,335.2039,0.008
+EleutherAI/pythia-1.4b,0.6161,6.0859,1.3193,5153,0.3552,0.5164,0.2831,7054,1414.6478,1,6391.1991,3.9171,156.4813,51.1243,2.8674,281.1762,3.2918,1169.8883,0.0205
+EleutherAI/pythia-2.8b,0.6468,5.0389,1.1814,5153,0.3877,0.541,0.2937,7054,2775.209,1,2892.0945,7.1129,243.5401,32.8488,5.6048,148.119,6.2766,2295.0479,0.0438
